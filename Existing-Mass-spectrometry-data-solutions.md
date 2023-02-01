@@ -1,5 +1,7 @@
 # Existing Packages Around Processing Mass spectrometry data
 
+I found the following solutions when googling "data processing mass spectrometry data"
+
 * mspypeline
   * https://academic.oup.com/bioinformaticsadvances/article/2/1/vbac004/6509547
   * (Python) https://github.com/siheming/mspypeline
